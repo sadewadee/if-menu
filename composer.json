@@ -1,0 +1,34 @@
+{
+    "name": "layered/if-menu",
+    "description": "Control menu items visibility with custom rules",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Andrei Igna",
+            "email": "andrei.igna@layered.studio"
+        },
+        {
+            "name": "sadewadee",
+            "role": "Contributor (Unofficial)"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "composer/installers": "^1.5 || ^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Layered\\IfMenu\\": "src/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "7.4"
+        },
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
