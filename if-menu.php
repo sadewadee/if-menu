@@ -1,12 +1,12 @@
 <?php
 /*
-Plugin Name: If Menu - Visibility control for menus (Unofficial)
+Plugin Name: If Menu - Visibility control for menus
 Plugin URI: https://layered.store/plugins/if-menu
 Description: Display tailored menu items to each visitor with visibility rules | Unofficial community version maintained by sadewadee
 Version: 0.20.1
 Requires PHP: 7.4
 Text Domain: if-menu
-Author: Layered, sadewadee (Unofficial)
+Author: Layered, sadewadee
 Author URI: https://layered.store
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
